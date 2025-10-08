@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Secuencial_2/1.0.0": {
+        "runtime": {
+          "Secuencial_2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Secuencial_2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

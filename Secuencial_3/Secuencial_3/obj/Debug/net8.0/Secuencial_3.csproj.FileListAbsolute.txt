@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\bin\Debug\net8.0\Secuencial_3.exe
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\bin\Debug\net8.0\Secuencial_3.deps.json
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\bin\Debug\net8.0\Secuencial_3.runtimeconfig.json
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\bin\Debug\net8.0\Secuencial_3.dll
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\bin\Debug\net8.0\Secuencial_3.pdb
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\obj\Debug\net8.0\Secuencial_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\obj\Debug\net8.0\Secuencial_3.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\obj\Debug\net8.0\Secuencial_3.AssemblyInfo.cs
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\obj\Debug\net8.0\Secuencial_3.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\obj\Debug\net8.0\Secuencial_3.dll
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\obj\Debug\net8.0\refint\Secuencial_3.dll
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\obj\Debug\net8.0\Secuencial_3.pdb
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\obj\Debug\net8.0\Secuencial_3.genruntimeconfig.cache
+C:\Users\HP\source\repos\Secuencial_3\Secuencial_3\obj\Debug\net8.0\ref\Secuencial_3.dll
